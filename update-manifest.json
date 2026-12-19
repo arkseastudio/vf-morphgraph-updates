@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.1.1",
-      "url": "https://github.com/arkseastudio/vf-morphgraph-updates/releases/download/v0.1.1/VF-Morphgraph-update.zip",
-      "size": 6428176,
-      "sha256": "3dfdab178f7d8bf80940ec5b47a4745488ed754429f856ddf001c0bf336f00e3",
+      "version": "0.1.2",
+      "url": "https://github.com/arkseastudio/vf-morphgraph-updates/releases/download/v0.1.2/VF-Morphgraph-update.zip",
+      "size": 6387563,
+      "sha256": "e7997358cf1b1bac2562fadbf38f14e886934a2ff895022b2c5d0e3b20302150",
       "file": "VF-Morphgraph.exe",
-      "notes": "v0.1.1 の変更点\n・タイトル画面をなくし、起動したらすぐ編集画面に入るようにしました（新規作成・プロジェクト・バックアップはファイルメニューから開けます）\n・すべての画面の文字に Zen Maru Gothic を適用しました\n・アプリアイコンをメッシュ格子のデザインにしました"
+      "notes": "v0.1.2 の変更点\n・アプリアイコンがメッシュ格子のデザインに変わらない問題を直しました"
     }
   }
 }
