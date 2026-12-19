@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.1.3",
-      "url": "https://github.com/arkseastudio/vf-morphgraph-updates/releases/download/v0.1.3/VF-Morphgraph-update.zip",
-      "size": 6389793,
-      "sha256": "897ade5858065f3ab5be0f084cde9b411b30fd46b2d5f6e02017bbe166205c0f",
+      "version": "0.2.0",
+      "url": "https://github.com/arkseastudio/vf-morphgraph-updates/releases/download/v0.2.0/VF-Morphgraph-update.zip",
+      "size": 6395438,
+      "sha256": "7bbbc0afabeacad0af4f2859b6ea3da4d9a359f6a8cf3197eacff3c06f525b2e",
       "file": "VF-Morphgraph.exe",
-      "notes": "v0.1.3 の変更点\n・タスクバーのアイコンが古いまま変わらない問題を直しました"
+      "notes": "v0.2.0 の変更点\n・パーツ分けを作り直しました。パーツは下絵から切り抜かれ、下には周囲の色で埋めた下敷きが置かれるので、動かしても空白や黒い縁が出にくくなりました\n・瞳などのパーツに「はみ出し防止先」を選べるようになりました。白目の外へはみ出さずに動かせます\n・パーツの「動きの大きさ」を調整できるようになりました\n・レイヤー一覧の順序が、そのまま重なり順になりました（上にあるものほど前面）\n・「付け足し追加」は、選んだパーツの形の内側だけに表示され、パーツと一緒に動きます\n・ペンの線を滑らかにしました。太さは円のボタンでも選べます\n・設定画面の見た目を整えました"
     }
   }
 }
